@@ -8,6 +8,11 @@
     "name": "Ori Bits LLC"
   },
   "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#35457f",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
