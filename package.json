@@ -2,7 +2,7 @@
   "name": "vs-classic-ori",
   "displayName": "Visual Studio Classic Ori Edition",
   "description": "Visual Studio Classic light theme with a navy frame, gold accents, tinted side panels and a dark, readable terminal.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "oribits",
   "author": {
     "name": "Ori Bits LLC"
@@ -21,10 +21,26 @@
   ],
   "keywords": [
     "theme",
+    "color theme",
+    "light theme",
     "light",
     "visual studio",
+    "visual studio classic",
+    "visual studio 2022",
+    "visual studio 2019",
+    "vs2022",
+    "vs2019",
     "classic",
-    "vs2022"
+    "navy",
+    "blue",
+    "gold",
+    "dark terminal",
+    "professional",
+    "c#",
+    "csharp",
+    "dotnet",
+    ".net",
+    "windows"
   ],
   "repository": {
     "type": "git",
@@ -33,6 +49,11 @@
   "homepage": "https://github.com/oribits/ori-vs-classic-theme#readme",
   "bugs": {
     "url": "https://github.com/oribits/ori-vs-classic-theme/issues"
+  },
+  "scripts": {
+    "package": "npx @vscode/vsce package",
+    "publish:marketplace": "npx @vscode/vsce publish",
+    "publish:openvsx": "npx ovsx publish"
   },
   "contributes": {
     "themes": [

@@ -1,3 +1,5 @@
 .vscode/**
 *.vsix
 .gitignore
+images/screenshots/**
+PUBLISHING.md
