@@ -2,7 +2,7 @@
   "name": "vs-classic-ori",
   "displayName": "Visual Studio Classic Ori Edition",
   "description": "Visual Studio Classic light theme with a navy frame, gold accents, tinted side panels and a dark, readable terminal.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "oribits",
   "author": {
     "name": "Ori Bits LLC"
