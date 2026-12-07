@@ -20,7 +20,7 @@ Open the Extensions view, search for **Visual Studio Classic Ori Edition**, and 
 
 ## Suggested settings
 
-A colour theme can't set fonts or icons, so set these yourself. For the Visual Studio look, use **Cascadia Mono**, the default editor font in Visual Studio 2022 (it comes with Visual Studio and Windows Terminal, or from [GitHub](https://github.com/microsoft/cascadia-code/releases)):
+A colour theme can't set fonts or icons, so set these yourself. For the Visual Studio look, use **Cascadia Mono**, Visual Studio's default editor font (it comes with Visual Studio and Windows Terminal, or from [GitHub](https://github.com/microsoft/cascadia-code/releases)):
 
 ```jsonc
 "editor.fontFamily": "Cascadia Mono, Consolas, monospace",
